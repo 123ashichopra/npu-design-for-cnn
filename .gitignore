@@ -1,0 +1,4 @@
+impl/
+*.gprj.user
+obj_dir/
+*.vcd

@@ -1,0 +1,14 @@
+<?xml version="1" encoding="UTF-8"?>
+<!DOCTYPE gowin-fpga-project>
+<Project>
+    <Template>FPGA</Template>
+    <Version>5</Version>
+    <Device name="GW5A-25A" pn="GW5A-LV25MG121NC1/I0">gw5a25a-002</Device>
+    <FileList>
+        <File path="../../rtl/compute/mac_unit.sv" type="file.verilog" enable="1"/>
+        <File path="../../rtl/compute/processing_element.sv" type="file.verilog" enable="1"/>
+        <File path="../../rtl/compute/pe_array.sv" type="file.verilog" enable="1"/>
+        <File path="pe_wrapper.sv" type="file.verilog" enable="1"/>
+        <File path="../../constraints/pe_array.sdc" type="file.sdc" enable="1"/>
+    </FileList>
+</Project>
