@@ -32,7 +32,6 @@ module weight_buffer #(
         MAC_PER_PE * DATA_WIDTH;
 
     // Internal memory declaration
-    // The attribute asks Gowin for block RAM, not flip-flops
 
     logic [WORD_WIDTH-1:0] mem [0:DEPTH-1] /* synthesis syn_ramstyle = "block_ram" */;
 
